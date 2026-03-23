@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nagpur-design.github.io/mosquito-net-nagpur/sitemap.xml
